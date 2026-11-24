@@ -22,6 +22,17 @@ function taille(taillePolice) {
         console.log("Illisible/ Barriere Sevet=ur");
     }
     else if (taillePolice > 12 && taillePolice < 15) {
-        console.log("Confort visuel/ Senior")
+        console.log("Lecture Standard")
+    }
+    else if (taillePolice > 15) {
+        console.log("Confort visuel/Senior")
     }
 }
+
+
+
+
+
+
+
+// Fonctions,Parametres par Defaut et Operateur
