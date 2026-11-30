@@ -6,6 +6,7 @@ for (var i = 0; i < 3; i++) {
     }, 100);
 
 }
+
 for (let j = 0; j < 3; j++) {
     setTimeout(function () {
         console.log("Avec let :" + j);
@@ -13,13 +14,15 @@ for (let j = 0; j < 3; j++) {
 
 }
 
+// Porquoi la premiere boucle affiche trois fois le chiffre 3 tandis que la seconde affiche 0,1,2:
+
 // Structures conditionnelles et Operateur Ternaire
 
 taillePolice = 11;
 
 function taille(taillePolice) {
     if (taillePolice < 12) {
-        console.log("Illisible/ Barriere Sevet=ur");
+        console.log("Illisible/ Barriere Severe");
     }
     else if (taillePolice > 12 && taillePolice < 15) {
         console.log("Lecture Standard")
@@ -30,9 +33,15 @@ function taille(taillePolice) {
 }
 
 
+// Reecrivez cette decision sous forne d'un operateur terniaree imbrique
 
+function taille(taillePolice) {
+    return taillePolice < 12 ? "Illisible / Barriere Severe"
+        : taillePolice <= 15 ?
+            "Lecture Standard" : taillePolice > 15 ? "Confort Visuel / Senior";
+}
 
-
+console.log(taille(11));
 
 
 // Fonctions,Parametres par Defaut et Operateur
