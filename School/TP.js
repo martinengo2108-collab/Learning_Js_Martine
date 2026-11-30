@@ -64,9 +64,22 @@ function appliquerZoom(element, facteur = 1.2) {
 }
 
 function calculerMoyenneTailles(...tailles) {
-    average = 0;
-    for (let i = 0; i < length.tailles; i++) {
-        
+    total = 0;
+    longeur = tailles.length;
+    for (let i = 0; i < tailles.length; i++) {
+        total = tailles[i] + total;
+
     }
+    return total / longeur;
 
 }
+
+console.log(calculerMoyenneTailles(10,19,13,11,9));
+
+function show(){
+   return arguments ;
+
+}
+console.log(show("a","y","s","a"));
+
+//commentaire: arguments n'est pas une tableau mais affiche les elements meme si ils ne sont declarerdans la function.
