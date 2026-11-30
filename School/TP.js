@@ -18,18 +18,18 @@ for (let j = 0; j < 3; j++) {
 
 // Structures conditionnelles et Operateur Ternaire
 
-//taillePolice = 11;
+let taillePolice = 11;
 
 //function taille(taillePolice) {
-  //  if (taillePolice < 12) {
-   //     console.log("Illisible/ Barriere Severe");
-    //}
-    //else if (taillePolice > 12 && taillePolice < 15) {
-      //  console.log("Lecture Standard")
-    //}
-    //else if (taillePolice > 15) {
-      //  console.log("Confort visuel/Senior")
-    //}
+//  if (taillePolice < 12) {
+//     console.log("Illisible/ Barriere Severe");
+//}
+//else if (taillePolice > 12 && taillePolice < 15) {
+//  console.log("Lecture Standard")
+//}
+//else if (taillePolice > 15) {
+//  console.log("Confort visuel/Senior")
+//}
 //}
 
 
@@ -38,21 +38,35 @@ for (let j = 0; j < 3; j++) {
 function taille(taillePolice) {
     return taillePolice < 12 ? "Illisible / Barriere Severe"
         : taillePolice <= 15 ?
-            "Lecture Standard" :  "Confort Visuel / Senior";
+            "Lecture Standard" : "Confort Visuel / Senior";
 }
 
 console.log(taille(17));
 
 // Implementation de la structure switch(nomPolice) qui associe une police a sa categorie
 
-function nomPolice(taillePolice){
-    switch(taillePolice){
-        case (taillePolice<12):
+function nomPolice(taillePolice) {
+    switch (true) {
+        case (taillePolice < 12):
             return "serif";
-        case (taillePolice<=15):
+        case (taillePolice <= 15):
             return "sans-serif";
-        case (taillePolice>15):
+        case (taillePolice > 15):
             return "monospace";
     }
 }
-// Fonctions,Parametres par Defaut et Operateur
+
+console.log(nomPolice(10))
+// Fonctions,Parametres par Defaut et Operateur Rest
+function appliquerZoom(element, facteur = 1.2) {
+    produit = element * facteur;
+    return produit;
+}
+
+function calculerMoyenneTailles(...tailles) {
+    average = 0;
+    for (let i = 0; i < length.tailles; i++) {
+        
+    }
+
+}
