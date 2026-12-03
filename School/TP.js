@@ -104,3 +104,4 @@ function ProfilVisuel(nom, zoomDefaut, contrastePrefere) {
 
 console.log(profilSenior);
 console.log(profilDaltonien);
+  

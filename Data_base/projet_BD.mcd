@@ -1,0 +1,5 @@
+CLIENT: num_client,nom, email
+
+PASSER, ON CLIENT, 11 COMMANDE
+
+COMMANDE: num_commande, date_commande, montant
