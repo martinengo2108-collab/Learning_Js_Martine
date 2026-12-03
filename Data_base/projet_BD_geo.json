@@ -1,0 +1,19 @@
+{
+  "width": 136,
+  "height": 296,
+  "cx": [
+    [ "CLIENT", 68 ],
+    [ "PASSER", 68 ],
+    [ "COMMANDE", 68 ]
+  ],
+  "cy": [
+    [ "CLIENT", 53 ],
+    [ "PASSER", 148 ],
+    [ "COMMANDE", 243 ]
+  ],
+  "shift": [
+    [ "PASSER,CLIENT,0", 0 ],
+    [ "PASSER,COMMANDE,0", 0 ]
+  ],
+  "ratio": []
+}
