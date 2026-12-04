@@ -1,18 +1,23 @@
 {
-  "width": 610,
-  "height": 626,
+  "width": 767,
+  "height": 918,
   "cx": [
     [ "ENTREPRISE", 67 ],
     [ "UTILISATEUR", 208 ],
-    [ "TRACER", 372 ],
-    [ "JOURNAL", 556 ],
+    [ "TRACER", 483 ],
+    [ "JOURNAL", 713 ],
     [ "CLIENT", 67 ],
-    [ "POSSEDER", 291 ],
-    [ "ADRESSE", 464 ],
+    [ "POSSEDER", 340 ],
+    [ "ADRESSE", 621 ],
     [ "FAMILLE", 67 ],
-    [ "APPARTENIR", 291 ],
-    [ "ARTICLE", 464 ],
-    [ "CONCERNER", 291 ]
+    [ "APPARTENIR", 340 ],
+    [ "ARTICLE", 621 ],
+    [ "CONCERNER", 67 ],
+    [ "FACTURER_A", 208 ],
+    [ "EXECUTER_A", 340 ],
+    [ "APPLIQUER_TVA", 483 ],
+    [ "TAUX_TVA", 621 ],
+    [ "DOCUMENT", 340 ]
   ],
   "cy": [
     [ "ENTREPRISE", 134 ],
@@ -25,7 +30,12 @@
     [ "FAMILLE", 513 ],
     [ "APPARTENIR", 513 ],
     [ "ARTICLE", 513 ],
-    [ "CONCERNER", 591 ]
+    [ "CONCERNER", 644 ],
+    [ "FACTURER_A", 644 ],
+    [ "EXECUTER_A", 644 ],
+    [ "APPLIQUER_TVA", 644 ],
+    [ "TAUX_TVA", 644 ],
+    [ "DOCUMENT", 802 ]
   ],
   "shift": [
     [ "TRACER,UTILISATEUR,0", 0 ],
@@ -34,7 +44,14 @@
     [ "POSSEDER,ADRESSE,0", 0 ],
     [ "APPARTENIR,ARTICLE,0", 0 ],
     [ "APPARTENIR,FAMILLE,0", 0 ],
-    [ "CONCERNER,CLIENT,0", 0 ]
+    [ "CONCERNER,CLIENT,0", 0 ],
+    [ "CONCERNER,DOCUMENT,0", 0 ],
+    [ "FACTURER_A,ADRESSE,0", 0 ],
+    [ "FACTURER_A,DOCUMENT,0", 0 ],
+    [ "EXECUTER_A,ADRESSE,0", 0 ],
+    [ "EXECUTER_A,DOCUMENT,0", 0 ],
+    [ "APPLIQUER_TVA,TAUX_TVA,0", 0 ],
+    [ "APPLIQUER_TVA,DOCUMENT,0", 0 ]
   ],
   "ratio": []
 }
