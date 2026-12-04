@@ -18,11 +18,22 @@ APPARTENIR, 11 ARTICLE, 0N FAMILLE
 ARTICLE:ref_article, designation, unite, prix_unitaire_ht
 
 CONCERNER, 0N CLIENT,11 DOCUMENT
+:
 FACTURER_A, 0N ADRESSE, 11 DOCUMENT
+:
 EXECUTER_A, 0N ADRESSE, 01 DOCUMENT
+:
 APPLIQUER_TVA, 0N TAUX_TVA, 11 DOCUMENT
+:
 TAUX_TVA: code_taux, libelle_taux, taux,date_effet
 
 DOCUMENT:id_document, numero, date_emission, date_creation, type_remise, status, taux_remise, montant_remise, exonere_tva, motif_exoneration
+/XT\ DOCUMENT <- DEVIS, FACTURE, AVOIR
+
+DEVIS: duree_validite, statut_devis
+:
+FACTURE: statut_facture, date_echeance
+:
+AVOIR: motif_avoir
 
 
