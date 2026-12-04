@@ -10,7 +10,7 @@ CLIENT: code_client, type_client, nom_client, niu_client, telephone, email, arch
 POSSEDER, ON CLIENT, 11 ADRESSE
 :
 ADRESSE: id_adresse, libelle, rue, ville, quartier, type_adresse
-
+:
 FAMILLE:id_famille, libelle_famille
 :
 APPARTENIR, 11 ARTICLE, 0N FAMILLE
@@ -28,12 +28,36 @@ APPLIQUER_TVA, 0N TAUX_TVA, 11 DOCUMENT
 TAUX_TVA: code_taux, libelle_taux, taux,date_effet
 
 DOCUMENT:id_document, numero, date_emission, date_creation, type_remise, status, taux_remise, montant_remise, exonere_tva, motif_exoneration
-/XT\ DOCUMENT <- DEVIS, FACTURE, AVOIR
+::
 
+
+
+
+::
+/XT\ DOCUMENT <- DEVIS, FACTURE, AVOIR
+::
+
+
+:
+
+::
 DEVIS: duree_validite, statut_devis
 :
 FACTURE: statut_facture, date_echeance
 :
 AVOIR: motif_avoir
+
+CONVERTIR, ON DEVIS, 01 FACTURE
+ANNULER, 01 FACTURE, 11 AVOIR
+
+STRUCTURE, 1N DOCUMENT, 11 SECTION
+SECTION: id_section, num_section, titre_section
+
+CONTENIR, 1N SECTION, 11 LIGNE
+LIGNE:id_ligne, ordre_ligne
+/XT\ LIGNE <- LIGNE_FOURNITURE, LIGNE_MO
+LIGNE_FOURNITURE: quantite, prix_unitaire_applique
+LIGNE_MO: nb_jours, nb_personnes, prix_journalier
+
 
 
