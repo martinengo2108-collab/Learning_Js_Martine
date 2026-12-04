@@ -1,3 +1,6 @@
+ENTREPRISE: id_entreprise,raison_sociale, forme_juridique, niu, rccm, adresse_siege, telephone, email, site_web, logo, rib, capital
+
+
 CLIENT: num_client,nom, email
 
 PASSER, ON CLIENT, 11 COMMANDE
