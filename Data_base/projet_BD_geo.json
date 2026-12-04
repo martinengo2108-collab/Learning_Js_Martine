@@ -1,17 +1,31 @@
 {
-  "width": 136,
-  "height": 296,
+  "width": 368,
+  "height": 650,
   "cx": [
-    [ "CLIENT", 68 ],
-    [ "PASSER", 68 ],
-    [ "COMMANDE", 68 ]
+    [ "ENTREPRISE", 67 ],
+    [ "ETABLIR", 193 ],
+    [ "UTILISATEUR", 310 ],
+    [ "EFFECTUER", 193 ],
+    [ "JOURNAL", 67 ],
+    [ "CLIENT", 193 ],
+    [ "PASSER", 193 ],
+    [ "COMMANDE", 193 ]
   ],
   "cy": [
-    [ "CLIENT", 53 ],
-    [ "PASSER", 148 ],
-    [ "COMMANDE", 243 ]
+    [ "ENTREPRISE", 134 ],
+    [ "ETABLIR", 134 ],
+    [ "UTILISATEUR", 134 ],
+    [ "EFFECTUER", 310 ],
+    [ "JOURNAL", 406 ],
+    [ "CLIENT", 406 ],
+    [ "PASSER", 502 ],
+    [ "COMMANDE", 597 ]
   ],
   "shift": [
+    [ "ETABLIR,ENTREPRISE,0", 0 ],
+    [ "ETABLIR,UTILISATEUR,0", 0 ],
+    [ "EFFECTUER,UTILISATEUR,0", 0 ],
+    [ "EFFECTUER,JOURNAL,0", 0 ],
     [ "PASSER,CLIENT,0", 0 ],
     [ "PASSER,COMMANDE,0", 0 ]
   ],

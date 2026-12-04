@@ -1,5 +1,5 @@
 ENTREPRISE: id_entreprise,raison_sociale, forme_juridique, niu, rccm, adresse_siege, telephone, email, site_web, logo, rib, capital
-
+ETABLIR, 0N ENTREPRISE, 11 UTILISATEUR
 UTILISATEUR: id_utilisateur, nom, prenom, email, password, role, Status
 
 EFFECTUER, 0N UTILISATEUR, 11 JOURNAL
