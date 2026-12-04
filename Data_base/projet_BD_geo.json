@@ -1,33 +1,33 @@
 {
-  "width": 888,
-  "height": 432,
+  "width": 776,
+  "height": 373,
   "cx": [
     [ "ENTREPRISE", 67 ],
-    [ "ETABLIR", 227 ],
-    [ "UTILISATEUR", 388 ],
-    [ "EFFECTUER", 559 ],
-    [ "JOURNAL", 716 ],
-    [ "CLIENT", 837 ],
-    [ "PASSER", 388 ],
-    [ "COMMANDE", 388 ]
+    [ "ETABLIR", 236 ],
+    [ "UTILISATEUR", 396 ],
+    [ "TRACER", 561 ],
+    [ "JOURNAL", 722 ],
+    [ "CLIENT", 236 ],
+    [ "POSSEDER", 396 ],
+    [ "ADRESSE", 561 ]
   ],
   "cy": [
     [ "ENTREPRISE", 134 ],
     [ "ETABLIR", 134 ],
     [ "UTILISATEUR", 134 ],
-    [ "EFFECTUER", 134 ],
+    [ "TRACER", 134 ],
     [ "JOURNAL", 134 ],
-    [ "CLIENT", 134 ],
-    [ "PASSER", 284 ],
-    [ "COMMANDE", 379 ]
+    [ "CLIENT", 284 ],
+    [ "POSSEDER", 284 ],
+    [ "ADRESSE", 284 ]
   ],
   "shift": [
     [ "ETABLIR,ENTREPRISE,0", 0 ],
     [ "ETABLIR,UTILISATEUR,0", 0 ],
-    [ "EFFECTUER,UTILISATEUR,0", 0 ],
-    [ "EFFECTUER,JOURNAL,0", 0 ],
-    [ "PASSER,CLIENT,0", 0 ],
-    [ "PASSER,COMMANDE,0", 0 ]
+    [ "TRACER,UTILISATEUR,0", 0 ],
+    [ "TRACER,JOURNAL,0", 0 ],
+    [ "POSSEDER,CLIENT,0", 0 ],
+    [ "POSSEDER,ADRESSE,0", 0 ]
   ],
   "ratio": []
 }

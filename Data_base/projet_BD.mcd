@@ -4,11 +4,12 @@ ETABLIR, 0N ENTREPRISE, 11 UTILISATEUR
 :
 UTILISATEUR: id_utilisateur, nom, prenom, email, password, role, Status
 :
-EFFECTUER, 0N UTILISATEUR, 11 JOURNAL
+TRACER, 0N UTILISATEUR, 11 JOURNAL
 :
 JOURNAL: id_journal, date_heure, action, entite_cible, id_cible,details
-CLIENT: num_client,nom, email
 
-PASSER, ON CLIENT, 11 COMMANDE
-
-COMMANDE: num_commande, date_commande, montant
+CLIENT: code_client, type_client, nom_client, niu_client, telephone, email, archive
+:
+POSSEDER, ON CLIENT, 11 ADRESSE
+:
+ADRESSE: id_adresse, libelle, rue, ville, quartier, type_adresse
