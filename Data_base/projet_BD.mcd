@@ -12,10 +12,9 @@ FAMILLE: #id_famille, libelle_famille
 ARTICLE: #ref_article, designation, unite, prix_unitaire_ht
 
 TAUX_TVA: #code_taux, libelle_taux, taux, date_effet
-
+:
 DOCUMENT: #id_document, numero, date_emission, date_creation, type_remise, montant_remise, exonere_tva, motif_exoneration
-
-
+:
 DEVIS: duree_validite, statut_devis
 
 FACTURE: statut_facture, date_echeance
@@ -25,7 +24,7 @@ AVOIR: motif_avoir
 SECTION: #id_section, num_section, titre_section
 
 LIGNE: #id_ligne, ordre_ligne
-
+:
 LIGNE_FOURNITURE: quantite, prix_unitaire_applique
 
 LIGNE_MO: nb_jours, nb_personnes, prix_journalier
