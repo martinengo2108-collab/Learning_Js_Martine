@@ -1,62 +1,278 @@
-ENTREPRISE: #id_entreprise, raison_sociale, forme_juridique, niu, rccm, adresse_siege, telephone, email, site_web, logo, rib, capital
-UTILISATEUR: #id_utilisateur, nom, prenom, email, password, role, Status
-
-JOURNAL: #id_journal, date_heure, action, entite_cible, id_cible, details
-
-CLIENT: #code_client, type_client, nom_client, niu_client, telephone, email, archive
-
-ADRESSE: #id_adresse, libelle, rue, ville, quartier, type_adresse
-
-FAMILLE: #id_famille, libelle_famille
-
-ARTICLE: #ref_article, designation, unite, prix_unitaire_ht
-
-TAUX_TVA: #code_taux, libelle_taux, taux, date_effet
 :
-DOCUMENT: #id_document, numero, date_emission, date_creation, type_remise, montant_remise, exonere_tva, motif_exoneration
 :
-DEVIS: duree_validite, statut_devis
+:
+:
+CLIENT: code_client, type_client, nom_client, niu_client, telephone, email, archive
+POSSEDER, ON CLIENT, 11 ADRESSE
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
 
-FACTURE: statut_facture, date_echeance
+:
+:
+TAUX_TVA: code_taux, libelle_taux, taux, date_effet
+APPLIQUER_TVA, 0N TAUX_TVA, 11 DOCUMENT
+CONCERNER, 0N CLIENT,11 DOCUMENT
+EXECUTER_A, 0N ADRESSE, 01 DOCUMENT
+ADRESSE: id_adresse, libelle, rue, ville, quartier, type_adresse
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
 
+:
+CONTENIR, 1N SECTION, 11 LIGNE
+SECTION: id_section, num_section, titre_section
+STRUCTURE, 1N DOCUMENT, 11 SECTION
+DOCUMENT: id_document, numero, date_emission, date_creation, type_remise, montant_remise, exonere_tva, motif_exoneration
+FACTURER_A, 0N ADRESSE, 11 DOCUMENT
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+
+:
+LIGNE: id_ligne, ordre_ligne
+:
 AVOIR: motif_avoir
-
-SECTION: #id_section, num_section, titre_section
-
-LIGNE: #id_ligne, ordre_ligne
+/XT\ DOCUMENT <- DEVIS, FACTURE, AVOIR
+DEVIS: duree_validite, statut_devis
 :
-LIGNE_FOURNITURE: quantite, prix_unitaire_applique
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
 
 LIGNE_MO: nb_jours, nb_personnes, prix_journalier
-
-REGLEMENT: num_reglement, date_reglement, montant, mode_paiement, reference_paiement
-
-TRACER, 0N UTILISATEUR, 11 JOURNAL
-
-POSSEDER, ON CLIENT, 11 ADRESSE
-
-APPARTENIR, 11 ARTICLE, 0N FAMILLE
-
-CONCERNER, 0N CLIENT,11 DOCUMENT
-
-FACTURER_A, 0N ADRESSE, 11 DOCUMENT
-
-EXECUTER_A, 0N ADRESSE, 01 DOCUMENT
-
-APPLIQUER_TVA, 0N TAUX_TVA, 11 DOCUMENT
-
-/XT\ DOCUMENT <- DEVIS, FACTURE, AVOIR
-
-CONVERTIR, ON DEVIS, 01 FACTURE
-
-ANNULER, 01 FACTURE, 11 AVOIR
-
-STRUCTURE, 1N DOCUMENT, 11 SECTION
-
-CONTENIR, 1N SECTION, 11 LIGNE
-
 /XT\ LIGNE <- LIGNE_FOURNITURE, LIGNE_MO
+:
+ANNULER, 01 FACTURE, 11 AVOIR
+FACTURE: statut_facture, date_echeance
+CONVERTIR, ON DEVIS, 01 FACTURE
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+ENTREPRISE: id_entreprise, raison_sociale, forme_juridique, niu, rccm, adresse_siege, telephone, email, site_web, logo, rib, capital
 
+:
+LIGNE_FOURNITURE: quantite, prix_unitaire_applique
 REFERENCER, 0N ARTICLE, 11 LIGNE_FOURNITURE
-
+ARTICLE: ref_article, designation, unite, prix_unitaire_ht
 PAYER, 0N FACTURE, 11 REGLEMENT
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+
+:
+:
+FAMILLE: id_famille, libelle_famille
+APPARTENIR, 11 ARTICLE, 0N FAMILLE
+REGLEMENT: num_reglement, date_reglement, montant, mode_paiement, reference_paiement
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+UTILISATEUR: id_utilisateur, nom, prenom, email, password, role, Status
+:
+:
+:
+
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+TRACER, 0N UTILISATEUR, 11 JOURNAL
+:
+:
+:
+
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+JOURNAL: id_journal, date_heure, action, entite_cible, id_cible, details
+:
+:
+:

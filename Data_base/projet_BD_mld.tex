@@ -2,8 +2,15 @@
 
 \begin{itemize}
   \item \relat{ADRESSE} (\prim{id\_adresse}, \attr{libelle}, \attr{rue}, \attr{ville}, \attr{quartier}, \attr{type\_adresse}, \foreign{code\_client})
+  \item \relat{ARTICLE} (\prim{ref\_article}, \attr{designation}, \attr{unite}, \attr{prix\_unitaire\_ht}, \foreign{id\_famille})
   \item \relat{CLIENT} (\prim{code\_client}, \attr{type\_client}, \attr{nom\_client}, \attr{niu\_client}, \attr{telephone}, \attr{email}, \attr{archive})
+  \item \relat{DOCUMENT} (\prim{id\_document}, \attr{numero}, \attr{date\_emission}, \attr{date\_creation}, \attr{type\_remise}, \attr{montant\_remise}, \attr{exonere\_tva}, \attr{motif\_exoneration}, \foreign{code\_taux}, \foreign{code\_client}, \foreign{id\_adresse 1}, \foreign{id\_adresse 2}, \attr{duree\_validite}, \attr{statut\_devis}, \attr{statut\_facture}, \attr{date\_echeance}, \foreign{id\_document 2}, \attr{motif\_avoir}, \foreign{id\_document 3})
   \item \relat{ENTREPRISE} (\prim{id\_entreprise}, \attr{raison\_sociale}, \attr{forme\_juridique}, \attr{niu}, \attr{rccm}, \attr{adresse\_siege}, \attr{telephone}, \attr{email}, \attr{site\_web}, \attr{logo}, \attr{rib}, \attr{capital})
+  \item \relat{FAMILLE} (\prim{id\_famille}, \attr{libelle\_famille})
   \item \relat{JOURNAL} (\prim{id\_journal}, \attr{date\_heure}, \attr{action}, \attr{entite\_cible}, \attr{id\_cible}, \attr{details}, \foreign{id\_utilisateur})
-  \item \relat{UTILISATEUR} (\prim{id\_utilisateur}, \attr{nom}, \attr{prenom}, \attr{email}, \attr{password}, \attr{role}, \attr{Status}, \foreign{id\_entreprise})
+  \item \relat{LIGNE} (\prim{id\_ligne}, \attr{ordre\_ligne}, \foreign{id\_section}, \attr{quantite}, \attr{prix\_unitaire\_applique}, \foreign{ref\_article}, \attr{nb\_jours}, \attr{nb\_personnes}, \attr{prix\_journalier})
+  \item \relat{REGLEMENT} (\prim{num\_reglement}, \attr{date\_reglement}, \attr{montant}, \attr{mode\_paiement}, \attr{reference\_paiement}, \foreign{id\_document})
+  \item \relat{SECTION} (\prim{id\_section}, \attr{num\_section}, \attr{titre\_section}, \foreign{id\_document})
+  \item \relat{TAUX\_TVA} (\prim{code\_taux}, \attr{libelle\_taux}, \attr{taux}, \attr{date\_effet})
+  \item \relat{UTILISATEUR} (\prim{id\_utilisateur}, \attr{nom}, \attr{prenom}, \attr{email}, \attr{password}, \attr{role}, \attr{Status})
 \end{itemize}
