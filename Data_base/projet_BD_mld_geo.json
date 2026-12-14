@@ -1,0 +1,40 @@
+{
+  "width": 1472,
+  "height": 1173,
+  "cx": [
+    [ "CLIENT", 682 ],
+    [ "TAUX_TVA", 315 ],
+    [ "ADRESSE", 1033 ],
+    [ "SECTION", 315 ],
+    [ "DOCUMENT", 682 ],
+    [ "LIGNE", 120 ],
+    [ "AVOIR", 489 ],
+    [ "DEVIS", 869 ],
+    [ "FACTURE", 682 ],
+    [ "ENTREPRISE", 1373 ],
+    [ "ARTICLE", 489 ],
+    [ "FAMILLE", 315 ],
+    [ "REGLEMENT", 682 ],
+    [ "UTILISATEUR", 1198 ],
+    [ "JOURNAL", 1198 ]
+  ],
+  "cy": [
+    [ "CLIENT", 89 ],
+    [ "TAUX_TVA", 194 ],
+    [ "ADRESSE", 194 ],
+    [ "SECTION", 344 ],
+    [ "DOCUMENT", 344 ],
+    [ "LIGNE", 494 ],
+    [ "AVOIR", 494 ],
+    [ "DEVIS", 494 ],
+    [ "FACTURE", 644 ],
+    [ "ENTREPRISE", 644 ],
+    [ "ARTICLE", 794 ],
+    [ "FAMILLE", 899 ],
+    [ "REGLEMENT", 899 ],
+    [ "UTILISATEUR", 899 ],
+    [ "JOURNAL", 1084 ]
+  ],
+  "shift": [],
+  "ratio": []
+}

@@ -98,7 +98,9 @@
     [ "TRACER,JOURNAL,0", 0 ]
   ],
   "ratio": [
-    [ "DOCUMENT_PARENT_#1 / DOCUMENT", 1.0 ],
+    [ "DOCUMENT_PARENT_#1 / DEVIS", 1.0 ],
+    [ "DOCUMENT_PARENT_#1 / FACTURE", 1.0 ],
+    [ "DOCUMENT_PARENT_#1 / AVOIR", 1.0 ],
     [ "LIGNE_PARENT_#2 / LIGNE", 1.0 ]
   ]
 }

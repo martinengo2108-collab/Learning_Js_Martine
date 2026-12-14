@@ -95,7 +95,7 @@ FACTURER_A, 0N ADRESSE, 11 DOCUMENT
 LIGNE: id_ligne, ordre_ligne
 :
 AVOIR: motif_avoir
-/XT\ DOCUMENT <- DEVIS, FACTURE, AVOIR
+/XT\ DOCUMENT -> DEVIS, FACTURE, AVOIR
 DEVIS: duree_validite, statut_devis
 :
 :

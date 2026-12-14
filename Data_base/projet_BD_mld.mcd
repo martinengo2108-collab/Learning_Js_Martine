@@ -1,0 +1,54 @@
+%%mocodo
+:::::::
+CLIENT: code_client, type_client, nom_client, niu_client, telephone, email, archive
+:::::::::
+
+
+:::
+TAUX_TVA: code_taux, libelle_taux, taux, date_effet
+:::::::
+ADRESSE: id_adresse, libelle, rue, ville, quartier, type_adresse, #code_client > CLIENT > code_client
+:::::
+
+
+:::
+SECTION: id_section, num_section, titre_section, #id_document > DOCUMENT > id_document
+:::
+DOCUMENT: id_document, numero, date_emission, date_creation, type_remise, montant_remise, exonere_tva, motif_exoneration, #code_taux > TAUX_TVA > code_taux, #code_client > CLIENT > code_client, #id_adresse 1 > ADRESSE > id_adresse, #id_adresse 2 > ADRESSE > id_adresse
+:::::::::
+
+
+:
+LIGNE: id_ligne, ordre_ligne, #id_section > SECTION > id_section, quantite, prix_unitaire_applique, #ref_article > ARTICLE > ref_article, nb_jours, nb_personnes, prix_journalier
+:::
+AVOIR: #id_document 1 > DOCUMENT > id_document, motif_avoir, #id_document 2 > FACTURE > id_document 1
+:::
+DEVIS: #id_document > DOCUMENT > id_document, duree_validite, statut_devis
+:::::::
+
+
+:::::::
+FACTURE: #id_document 1 > DOCUMENT > id_document, statut_facture, date_echeance, #id_document 2 > DEVIS > id_document
+:::::::
+ENTREPRISE: id_entreprise, raison_sociale, forme_juridique, niu, rccm, adresse_siege, telephone, email, site_web, logo, rib, capital
+:
+
+
+:::::
+ARTICLE: ref_article, designation, unite, prix_unitaire_ht, #id_famille > FAMILLE > id_famille
+:::::::::::
+
+
+:::
+FAMILLE: id_famille, libelle_famille
+:::
+REGLEMENT: num_reglement, date_reglement, montant, mode_paiement, reference_paiement, #id_document 1 > FACTURE > id_document 1
+:::::
+UTILISATEUR: id_utilisateur, nom, prenom, email, password, role, Status
+:::
+
+
+
+:::::::::::::
+JOURNAL: id_journal, date_heure, action, entite_cible, id_cible, details, #id_utilisateur > UTILISATEUR > id_utilisateur
+:::
