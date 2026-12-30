@@ -24,8 +24,46 @@
     </header>
 
     <main class="container">
+
+        <section class="welcome">
+            <h1>Malaria Dashboard - Cameroon</h1>
+
+            <p>Analyse de la prevalence du paludisme au Cameroun</p>
         
-        <section class="welcome"></section>
+        </section>
+
+        <section class="stats">
+
+            <div class="stats-card">
+
+                <h3>Observations</h3>
+
+                <p>{{ total_observations }}</p>
+            </div>
+
+            <div class="stats-card">
+
+                <h3>Locations</h3>
+                <p>{{ total_locations }}</p>
+
+            </div>
+
+            <div class="stats-card">
+
+                <h3>Années d'enquête</h3>
+                <p>{{ total_years }}</p>
+
+            </div>
+
+        </section>
+
+        <section class="charts">
+            <div class="chart-card">
+                <h2>Evolution de la prevalence</h2>
+
+                <canvas id="prevalenceChart"></canvas>
+            </div>
+        </section>
     </main>
     
 </body>
