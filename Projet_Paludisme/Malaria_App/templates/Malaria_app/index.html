@@ -68,11 +68,34 @@
 
         <section class="charts">
             <div class="chart-card">
-                <h2>Evolution de la prevalence</h2>
 
-                <canvas id="prevalenceChart"></canvas>
+                <div class="chart-header">
+                    <div>
+                        <h2>Évolution de la prévalence du paludisme</h2>
+                        <p>Comparaison entre les différentes années d'enquête</p>
+                    </div>
+
+                    <div class="filter-container">
+                        <label for="locationSelect">Domaine géographique</label>
+
+                        <select id="locationSelect">
+                            {% for location in chart_data.keys %}
+                            <option value="{{ location }}">
+                                {{ location }}
+                            </option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="prevalenceChart"></canvas>
+                </div>
+
             </div>
         </section>
+
+        {{ chart_data|json_script:"chart-data" }}
 
     </main>
 
