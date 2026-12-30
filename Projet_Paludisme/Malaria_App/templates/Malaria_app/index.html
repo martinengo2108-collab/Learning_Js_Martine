@@ -94,10 +94,11 @@
 
             </div>
         </section>
-
-        {{ chart_data|json_script:"chart-data" }}
-
     </main>
+
+    {{ chart_data|json_script:"chart-data" }}
+
+
 
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script src="{% static 'Malaria_App/js/dashboard.js' %}"></script>
