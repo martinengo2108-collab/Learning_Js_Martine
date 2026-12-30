@@ -10,4 +10,4 @@ def dashboard(request):
         'total_years': MalariaData.objects.values('survey_year').distinct().count(),
     }
 
-    return render(request, 'Malaria_App/dashboard.html', context)
+    return render(request, 'Malaria_app/index.html', context)
