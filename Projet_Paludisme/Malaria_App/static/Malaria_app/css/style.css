@@ -1,0 +1,214 @@
+
+/* =========================
+   1. VARIABLES
+========================= */
+
+:root {
+    --primary-color: #123B5D;
+    --secondary-color: #17A2A4;
+    --background-color: #F4F7FA;
+    --card-color: #FFFFFF;
+    --text-color: #243447;
+    --muted-color: #718096;
+    --border-color: #E2E8F0;
+}
+
+
+/* =========================
+   2. RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+
+/* =========================
+   3. NAVBAR
+========================= */
+
+.navbar {
+    background-color: var(--primary-color);
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 6%;
+}
+
+.navbar h2 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar h2 span {
+    color: var(--secondary-color);
+    margin-left: 5px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar nav a:hover {
+    color: var(--secondary-color);
+}
+
+
+/* =========================
+   4. MAIN CONTAINER
+========================= */
+
+.container {
+    width: 88%;
+    max-width: 1400px;
+    margin: 40px auto;
+}
+
+
+/* =========================
+   5. WELCOME SECTION
+========================= */
+
+.welcome {
+    margin-bottom: 35px;
+}
+
+.welcome h1 {
+    font-size: 30px;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    font-size: 16px;
+    color: var(--muted-color);
+}
+
+
+/* =========================
+   6. STATISTICS CARDS
+========================= */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    background-color: var(--card-color);
+    padding: 25px;
+    border-radius: 12px;
+
+    border-left: 5px solid var(--secondary-color);
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.stat-card h3 {
+    font-size: 15px;
+    color: var(--muted-color);
+    margin-bottom: 15px;
+}
+
+.stat-card p {
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+
+/* =========================
+   7. CHARTS SECTION
+========================= */
+
+.charts {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+
+.chart-card {
+    background-color: var(--card-color);
+    padding: 25px;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.chart-card h2 {
+    font-size: 20px;
+    color: var(--primary-color);
+    margin-bottom: 25px;
+}
+
+.chart-card canvas {
+    width: 100% !important;
+    max-height: 400px;
+}
+
+
+/* =========================
+   8. RESPONSIVE DESIGN
+========================= */
+
+@media screen and (max-width: 900px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .container {
+        width: 92%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        gap: 15px;
+    }
+
+    .welcome h1 {
+        font-size: 24px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card p {
+        font-size: 28px;
+    }
+}
